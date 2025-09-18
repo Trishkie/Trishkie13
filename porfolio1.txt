@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Donna Mae Tambis - Portfolio</title>
+  <meta name="description" content="Professional portfolio for Donna Mae Tambis" />
+  <style>
+    :root{--bg:#0a0f1f;--card:#111827;--muted:#9ca3af;--accent:#3b82f6;--accent2:#06b6d4}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial}
+    body{background:linear-gradient(135deg,#0a0f1f 0%,#1e293b 100%);color:#e6eef6;line-height:1.55}
+    .container{max-width:1000px;margin:32px auto;padding:24px}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{flex:0 0 112px;height:112px;border-radius:16px;background:linear-gradient(135deg,var(--accent2),var(--accent));display:flex;align-items:center;justify-content:center;font-weight:700;color:#04263a;font-size:26px}
+    h1{margin:0;font-size:28px}
+    p.lead{margin:6px 0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:24px;margin-top:20px}
+    .card{background:rgba(255,255,255,0.05);padding:18px;border-radius:14px;box-shadow:0 8px 20px rgba(0,0,0,0.5)}
+    .section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;font-size:18px;color:var(--accent2)}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:rgba(255,255,255,0.06);padding:6px 10px;border-radius:999px;font-size:13px}
+    .experience{display:flex;flex-direction:column;gap:12px}
+    .exp{border-left:3px solid var(--accent2);padding:10px 14px;border-radius:6px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent)}
+    .muted{color:var(--muted);font-size:14px}
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px}
+    .contact-list{display:flex;flex-direction:column;gap:8px}
+    .project-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .proj{padding:12px;border-radius:10px;background:rgba(255,255,255,0.04)}
+    @media (max-width:880px){.grid{grid-template-columns:1fr}.avatar{width:88px;height:88px;font-size:20px}.project-grid{grid-template-columns:1fr}}
+    a.btn{display:inline-block;padding:8px 12px;border-radius:8px;background:linear-gradient(90deg,var(--accent2),var(--accent));color:#04263a;text-decoration:none;font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">DM</div>
+      <div>
+        <h1>Donna Mae Tambis — <span class="muted">General Virtual Assistant</span></h1>
+        <p class="lead">Highly motivated and detail-oriented Virtual Assistant with 7+ years of experience in sales, data entry, quality assurance, and client support. Skilled in administrative tasks, CRM tools, and customer service to streamline operations and boost efficiency.</p>
+        <div style="margin-top:8px">
+          <a class="btn" href="mailto:dmtambis25@yahoo.com">Email</a>
+          <a class="btn" style="margin-left:8px" href="#">LinkedIn</a>
+          <a class="btn" style="margin-left:8px" href="DONNA_MAE_TAMBIS_CV.pdf" download>Download CV</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <div class="section-title"><strong>Work Experience</strong></div>
+          <div class="experience">
+            <div class="exp">
+              <strong>Part-Time Data Entry / GHL Assistant — My Oil Sticker Company (US-based)</strong>
+              <div class="muted">March 2025 – Present</div>
+              <ul>
+                <li>Entered and organized customer and client data with accuracy.</li>
+                <li>Set up automations and workflows in GoHighLevel (GHL) to improve efficiency.</li>
+                <li>Supported onboarding of new clients and assisted with customer inquiries.</li>
+              </ul>
+            </div>
+
+            <div class="exp">
+              <strong>Sales Associate — Majestic Ham & Food Products</strong>
+              <div class="muted">April 2018 – June 2025</div>
+              <ul>
+                <li>Provided excellent customer service and recommended products tailored to client needs.</li>
+                <li>Consistently achieved sales targets through upselling strategies.</li>
+                <li>Maintained long-term customer relationships for repeat business.</li>
+              </ul>
+            </div>
+
+            <div class="exp">
+              <strong>Encoder / Quality Assurance — Sony Services</strong>
+              <div class="muted">August 2017 – January 2018</div>
+              <ul>
+                <li>Performed data entry, verification, and system maintenance with high accuracy.</li>
+                <li>Conducted quality checks to ensure compliance with standards.</li>
+                <li>Suggested process improvements to reduce errors and downtime.</li>
+              </ul>
+            </div>
+
+            <div class="exp">
+              <strong>Saleslady — FBT III Trading</strong>
+              <div class="muted">November 2009 – May 2017</div>
+              <ul>
+                <li>Handled product sales of prepaid cards, cellphone accessories, and gadgets.</li>
+                <li>Assisted customers in selecting products and ensured a positive experience.</li>
+                <li>Contributed to achieving store sales targets and overall business performance.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title"><strong>Projects & Achievements</strong></div>
+          <div class="project-grid">
+            <div class="proj">
+              <strong>CRM Workflow Automation</strong>
+              <div class="muted">Improved efficiency with GoHighLevel</div>
+              <p>Set up automated workflows that reduced manual client onboarding time by 40%.</p>
+            </div>
+            <div class="proj">
+              <strong>Sales Performance</strong>
+              <div class="muted">Majestic Ham & Food Products</div>
+              <p>Consistently exceeded monthly sales targets and built strong repeat customer base.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title"><strong>Education</strong></div>
+          <div>
+            <strong>Diploma in Information Technology</strong>
+            <div class="muted">Advance Central College — 2007–2009</div>
+          </div>
+        </section>
+      </main>
+
+      <aside>
+        <div class="card">
+          <div class="section-title"><strong>Contact</strong></div>
+          <div class="contact-list">
+            <div><strong>Email</strong><div class="muted">dmtambis25@yahoo.com</div></div>
+            <div><strong>Phone</strong><div class="muted">+63 927 044 9419</div></div>
+            <div><strong>Location</strong><div class="muted">Quezon City, Philippines</div></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title"><strong>Core Skills</strong></div>
+          <div class="skills">
+            <span class="skill">Administrative Support</span>
+            <span class="skill">Data Entry</span>
+            <span class="skill">Calendar & Email Management</span>
+            <span class="skill">Social Media Management</span>
+            <span class="skill">Quality Assurance</span>
+            <span class="skill">Sales & Customer Service</span>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title"><strong>Tools</strong></div>
+          <div class="muted">Microsoft Office (Word, Excel, PowerPoint)<br>Google Workspace (Docs, Sheets, Drive)<br>CRM Tools: GoHighLevel (GHL)</div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title"><strong>Availability</strong></div>
+          <div class="muted">Open to full-time, part-time, and freelance opportunities</div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <div class="muted">Designed & built by Donna Mae Tambis • Last updated: September 2025</div>
+    </footer>
+  </div>
+</body>
+</html>
